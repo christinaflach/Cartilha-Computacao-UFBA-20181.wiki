@@ -8,7 +8,7 @@ Welcome to the Cartilha-Computacao-UFBA wiki!
 ### On github 
 
 + [Git Basics - Getting a Git Repository](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository)
-+ [Try Git](Try Git: https://try.github.io/levels/1/challenges/1)
++ [Try Git](https://try.github.io/levels/1/challenges/1)
 
 ### On github (faq)
 
