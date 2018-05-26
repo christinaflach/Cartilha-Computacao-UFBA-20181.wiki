@@ -2,10 +2,15 @@ Welcome to the Cartilha-Computacao-UFBA wiki!
 
 + [Cartilha](https://github.com/christinaflach/Cartilha-Computacao-UFBA/blob/mata39-20181/public/index.html)
 
-### Converters
+### On markdown
 
-+ [LaTeX to Markdown](https://tex.stackexchange.com/questions/341899/latex-to-markdown-converter)
++ [The Ultimate Guide to Markdown](https://blog.ghost.org/markdown/)
 + [Markdown and including multiple files](https://stackoverflow.com/questions/4779582/markdown-and-including-multiple-files)
+
+### On converters
+
++ [Pandoc](https://pandoc.org/)
++ [LaTeX to Markdown](https://tex.stackexchange.com/questions/341899/latex-to-markdown-converter)
 
 ### On github 
 
